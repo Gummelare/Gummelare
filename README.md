@@ -1,58 +1,99 @@
-<!-- ============ BANNER ============ -->
-<div align="center">
+<!-- HEADER BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:7C3AED&height=220&section=header&text=GAME%20DEVELOPER&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Building%20worlds%20one%20line%20at%20a%20time&descAlignY=58&descSize=15" width="100%" />
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,60:0b3d4a,100:00e5ff&text=Network%20Enthusiast&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=build%20%C2%B7%20test%20%C2%B7%20secure%20%C2%B7%20document&descAlignY=58&descSize=16" alt="banner"/>
+<h2 align="center">Hey! I'm Your Name 👋</h2>
 
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=00E5FF&center=true&vCenter=true&width=520&lines=IT+Infrastructure+%26+Network+Engineer;Switching+%C2%B7+Routing+%C2%B7+Firewall+%C2%B7+VPN;Building+and+testing+real+infrastructure" alt="typing"/>
-</a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Game+Developer+Enthusiast;Indie+Game+Dreamer;Learning+%26+Building+Every+Day" />
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Game%20Development-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Creative%20Coding-06B6D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Always%20Learning-22C55E?style=flat-square" />
+</p>
 
-![Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=profile+views&color=00e5ff&style=flat-square&labelColor=0d1117)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=followers&style=flat-square&color=00e5ff&labelColor=0d1117)
-![Location](https://img.shields.io/badge/📍_Kota,_Negara-0d1117?style=flat-square&labelColor=0d1117&color=30363d)
+---
 
-</div>
+### 🎮 About Me
 
-<br/>
+<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-<!-- ============ ABOUT ME ============ -->
-## `~/about`
+I'm a **Game Developer Enthusiast** who loves exploring the world of game development.
 
-```bash
-$ whoami
-  Nama     : Rahmat Agung
-  Role     : Network Enthusiast
-  Lokasi   : Jakarta
-```
+- 🎮 Interested in game design & development
+- 💻 Learning gameplay programming
+- 🚀 Building creative game projects
+- 🎨 Exploring game visuals & mechanics
+- 🌱 Always improving my skills
 
-<br/>
+<br clear="right"/>
 
-<!-- ============ JOURNEY ============ -->
-## `~/journey`
+### 🛠️ Tech Stack & Tools
 
-> Klik topik untuk baca catatan lengkapnya.
-> ✅ selesai &nbsp;·&nbsp; 🔄 sedang jalan &nbsp;·&nbsp; 🔜 antrean
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=unity,unreal,godot,cs,cpp,python,blender,git,github,vscode&theme=dark" />
+</p>
 
-| # | Topik | Status | Catatan singkat |
-|:-:|:--|:-:|:--|
-| 01 | [**Network Fundamentals**](journey/01-network-fundamentals.md) | 🔄 | OSI, TCP/IP, subnetting, ARP |
+### 🚀 What I'm Working On
 
-<sub>Mau tambah journey baru? Lihat cara di <a href="journey/README.md">journey/README.md</a>.</sub>
+<table>
+  <tr>
+    <td width="50%">
+      <h4>🎮 Game Development</h4>
+      Exploring game engines and building interactive experiences.
+    </td>
+    <td width="50%">
+      <h4>⚙️ Gameplay Programming</h4>
+      Learning mechanics, physics, and game systems.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>🎨 Game Design</h4>
+      Experimenting with visual styles and level design.
+    </td>
+    <td width="50%">
+      <h4>🌱 Continuous Learning</h4>
+      Improving my skills through personal projects.
+    </td>
+  </tr>
+</table>
 
-<br/>
+### 📊 GitHub Statistics
 
-<!-- ============ GITHUB ACTIVITY ============ -->
-## `~/activity`
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=06B6D4" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" />
+</p>
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00e5ff&icon_color=00e5ff&text_color=c9d1d9&hide_title=true" />
-<img height="150" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0d1117&ring=00e5ff&fire=00e5ff&currStreakLabel=00e5ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
+### 🌐 Let's Connect
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=c9d1d9&line=00e5ff&point=ffffff&area=true&area_color=00e5ff&hide_border=true" />
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_PORTFOLIO">
+    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=0:00e5ff,100:0d1117" />
+---
 
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0F172A&height=100&section=footer" width="100%" />
+</p>
+
+<p align="center">
+  <i>"Turning imagination into interactive experiences."</i> 🎮
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
